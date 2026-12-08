@@ -23,7 +23,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD8](td08_enonce.ipynb) | Pandas : agrégation et transformation | :white_check_mark: |
 | [TD9](td09_enonce.ipynb) | Rattrapage et quiz bilan | :white_check_mark: |
 | [TD10](td10_enonce.ipynb) | Découpage, indexation et visualisation des DataFrames | :white_check_mark: |
-| [TD11](td011_enonce.ipynb) | Introduction à Git | :white_check_mark: |
+| [TD11](td011_enonce.ipynb) | Mini-projet 2 - Analyse des scores SAT NYC | :white_check_mark: |
 
 ## Crédits
 
